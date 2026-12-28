@@ -1,0 +1,1 @@
+{"name":"@articula/speech","version":"0.1.0","private":true,"type":"module","exports":{".":"./src/index.ts","./server":"./src/server.ts"},"dependencies":{"@articula/phonetics":"0.1.0","microsoft-cognitiveservices-speech-sdk":"1.53.0","zod":"4.6.7"}}

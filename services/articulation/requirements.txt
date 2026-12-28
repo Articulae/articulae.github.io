@@ -1,0 +1,6 @@
+# Verified on CPython 3.12 with the PyTorch CPU wheels
+fastapi==0.169.1
+uvicorn==0.58.0
+numpy==2.5.5
+scipy==1.18.1
+torch==2.16.0

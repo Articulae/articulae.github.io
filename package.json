@@ -1,0 +1,39 @@
+{
+  "name": "articula",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "npm run dev -w @articula/web --",
+    "dev:https": "npm run dev -- --experimental-https",
+    "build": "npm run build -w @articula/web",
+    "start": "npm run start -w @articula/web --",
+    "lint": "eslint apps/web packages tests scripts",
+    "typecheck": "tsc -p apps/web/tsconfig.json --noEmit && tsc --noEmit -p tests/tsconfig.json",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "format": "prettier --write 'apps/web/{app,components,hooks,services,stores,tests,workers}/**/*.{ts,tsx,css}' 'packages/**/*.ts' 'tests/**/*.ts'"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@testing-library/react": "16.3.3",
+    "@types/node": "^24.0.0",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "esbuild": "^0.28.2",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.3",
+    "fake-indexeddb": "^6.2.4",
+    "jsdom": "31.3.0",
+    "prettier": "3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  }
+}

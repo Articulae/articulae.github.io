@@ -1,0 +1,39 @@
+{
+  "name": "@articula/web",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "prebuild": "node ../../scripts/assets/runtime.mjs",
+    "predev": "node ../../scripts/assets/runtime.mjs"
+  },
+  "dependencies": {
+    "@articula/phonetics": "0.1.0",
+    "@articula/speech": "0.1.0",
+    "@bjorn3/browser_wasi_shim": "^0.4.2",
+    "@echogarden/flite-wasi": "^0.1.1",
+    "@fontsource-variable/inter": "6.0.1",
+    "@fontsource-variable/manrope": "6.0.0",
+    "@fontsource-variable/noto-sans": "6.0.1",
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "idb": "8.0.4",
+    "lucide-react": "1.96.0",
+    "motion": "15.0.3",
+    "next": "16.5.3",
+    "onnxruntime-web": "1.31.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.188.0",
+    "zod": "4.6.7",
+    "zustand": "5.1.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/three": "0.188.0",
+    "postcss": "8.5.35",
+    "tailwindcss": "4.3.5"
+  }
+}
